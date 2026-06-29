@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dra. Aline Souza | Advocacia Criminal Especializada 24h</title>
+    
+    <!-- Fontes de Autoridade -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --vinho: #2b040b;
+            --dourado: #c6a059;
+            --dourado-grad: linear-gradient(135deg, #d4af37 0%, #fcf6ba 45%, #aa771c 100%);
+            --branco: #ffffff;
+        }
+
+        /* RESET GERAL */
+        * { margin: 0; padding: 0; box-sizing: border-box; border: none; outline: none; }
+        
+        body { 
+            font-family: 'Montserrat', sans-serif; 
+            background-color: var(--vinho); 
+            color: var(--branco); 
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* CONTAINER COM MARGENS LATERAIS IGUAL AO SITE DELA (RESPIRO) */
+        .container { 
+            max-width: 1400px; 
+            margin: 0 auto; 
+            padding: 0 8%; /* Cria o recuo lateral profissional */
+        }
+
+        /* HEADER - LOGO PEQUENA E COM MARGEM DO TOPO */
+        header { 
+            padding-top: 60px;    /* Respiro superior */
+            padding-bottom: 30px; 
+            text-align: left; 
+        }
+        
+        .logo-box {
+    width: 150px;
+    display: block;
+}
+
+.logo-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 20px;
+}
+
+        
+        .logo-box img {
+            .logo-container {
+    padding: 10px;
+}
+
+.logo-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+          
+        }
+
+        /* HERO - ALINHADO À ESQUERDA COM MARGENS AMPLAS */
+        .hero { 
+            padding-top: 40px;
+            padding-bottom: 100px;
+            text-align: left;
+        }
+
+        .hero-content { 
+            max-width: 750px; /* Evita que o texto espalhe demais na tela */
+        }
+
+        .tag-24h {
+            color: var(--dourado);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            display: inline-block;
+            margin-bottom: 20px;
+            border-left: 3px solid var(--dourado);
+            padding-left: 15px;
+            font-size: 0.9rem;
+        }
+
+        .hero h1 { 
+            font-family: 'Playfair Display', serif; 
+            font-size: clamp(2.2rem, 5vw, 3.8rem); /* Responsivo e impactante */
+            line-height: 1.1; 
+            margin-bottom: 30px;
+        }
+
+        .hero p { 
+            font-size: clamp(1.1rem, 2vw, 1.4rem);
+            margin-bottom: 50px; 
+            font-weight: 300;
+            opacity: 0.9;
+        }
+
+        /* BOTÕES */
+        .btn-group { 
+            display: flex; 
+            gap: 30px; 
+            align-items: center; 
+            flex-wrap: wrap;
+        }
+
+        /* BOTÃO PULSAR (FISICAMENTE) */
+        .btn-pulsar {
+            background: var(--dourado-grad);
+            color: #2b040b;
+            padding: 22px 45px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1.1rem;
+            border-radius: 4px;
+            text-transform: uppercase;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            display: inline-block;
+            animation: pulsar-fisico 1.8s infinite ease-in-out;
+            cursor: pointer;
+        }
+
+        @keyframes pulsar-fisico {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.06); }
+            100% { transform: scale(1); }
+        }
+
+        .btn-info {
+            color: var(--branco);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            border-bottom: 2px solid var(--dourado);
+            padding-bottom: 5px;
+            transition: 0.3s;
+        }
+        .btn-info:hover { color: var(--dourado); }
+
+        /* QUADRADOS DE SERVIÇOS (REPRESENTANDO OS CARDS DO SITE) */
+        .servicos-area { 
+            padding: 100px 0; 
+            background: rgba(0,0,0,0.2); 
+            border-top: 1px solid rgba(198,160,89,0.1); 
+        }
+        
+        .grid-cards { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+            gap: 40px; 
+            margin-bottom: 80px;
+        }
+
+        .card-quadrado { 
+            background: rgba(255,255,255,0.03); 
+            padding: 50px; 
+            border: 1px solid rgba(198, 160, 89, 0.2);
+            text-align: left;
+            transition: 0.4s;
+        }
+        
+        .card-quadrado:hover { border-color: var(--dourado); background: rgba(255,255,255,0.06); }
+
+        .card-quadrado h3 { 
+            font-family: 'Playfair Display', serif; 
+            color: var(--dourado); 
+            font-size: 1.8rem; 
+            margin-bottom: 20px; 
+        }
+
+        .card-quadrado p { font-size: 1.1rem; opacity: 0.8; }
+
+        .container-final { text-align: center; padding: 40px 0 100px 0; }
+
+        /* WHATSAPP FLUTUANTE */
+        .float-wpp {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            background: #25d366;
+            width: 70px; height: 70px;
+            border-radius: 50%;
+            display: flex; justify-content: center; align-items: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            z-index: 1000;
+        }
+
+        footer { padding: 60px 0; text-align: center; opacity: 0.5; font-size: 0.85rem; border-top: 1px solid rgba(198,160,89,0.1); letter-spacing: 1px; }
+
+        /* MOBILE - AJUSTE DE MARGENS */
+        @media (max-width: 768px) {header {header {
+    padding-top: 40px;
+    padding-bottom: 10px;
+}
+
+.hero {
+    padding-top: 20px;
+}
+
+.btn-pulsar {
+    width: 100%;
+    text-align: center;
+    padding: 18px 20px;
+}
+
+.btn-group {
+    gap: 15px;
+}
+    padding-top: 40px;
+    padding-bottom: 10px;
+}
+
+.hero {
+    padding-top: 20px;
+}
+            .container { padding: 0 6%; }
+            header { padding-top: 40px; }
+            .hero h1 { font-size: 2.5rem; }
+            .btn-group { flex-direction: column; align-items: flex-start; }
+            .logo-box { width: 220px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER COM MARGEM LATERAL E SUPERIOR -->
+    <header class="container">
+        <div class="logo-box">
+            <!-- Link da imagem direto do seu postimg -->
+            <img src="https://i.postimg.cc/TKMkjdGh/LOGO-ALINE-SOUZA-1024x284.png" alt="Dra. Aline Souza">
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL (HERO) ALINHADO À ESQUERDA -->
+    <main class="container hero">
+        <div class="hero-content">
+            <span class="tag-24h">Atendimento Criminal Especializado 24h</span>
+            <h1>Sua liberdade e seus direitos não podem esperar.</h1>
+            <p>Atuação jurídica estratégica e imediata para casos de Prisão em Flagrante, Audiências de Custódia e Medidas Urgentes.</p>
+            
+            <div class="btn-group">
+                <!-- BOTÃO INICIAL PULSANDO -->
+                <a href="https://wa.me/5521971733697?text=Olá, vim pela sua landing Page, gostaria de mais informações." class="btn-pulsar">
+                    Falar com a Dra. Aline Agora
+                </a>
+                <a href="https://wa.me/5521971733697?text=Olá, vim pela sua landing Page, gostaria de mais informações." class="btn-info">
+                    
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- SEÇÃO DE QUADRADOS (CARDS) COM RESPIRO -->
+    <section class="servicos-area">
+        <div class="container">
+            <div class="grid-cards">
+                <div class="card-quadrado">
+                    <h3>Flagrante 24h</h3>
+                    <p>Acompanhamento imediato em delegacias para garantir o respeito aos direitos constitucionais e evitar abusos desde o primeiro momento.</p>
+                </div>
+                <div class="card-quadrado">
+                    <h3>Audiência de Custódia</h3>
+                    <p>Defesa técnica focada na liberdade provisória, analisando a legalidade da prisão e buscando o relaxamento imediato do cliente.</p>
+                </div>
+                <div class="card-quadrado">
+                    <h3>Habeas Corpus</h3>
+                    <p>Impetração de medidas urgentes em todas as instâncias para combater constrangimentos ilegais e garantir o direito de ir e vir.</p>
+                </div>
+            </div>
+
+            <!-- BOTÃO FINAL APÓS AS INFORMAÇÕES -->
+            <div class="container-final">
+                <a href="https://wa.me/5521971733697?text=Olá, vim pela sua landing Page, gostaria de mais informações." class="btn-pulsar">
+                    Acionar Defesa Criminal Agora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            DRA. ALINE SOUZA ADVOCACIA CRIMINAL ESPECIALIZADA | OAB/BA 53.606
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLUTUANTE -->
+    <a href="https://wa.me/5521971733697?text=Olá, vim pela sua landing Page, gostaria de mais informações." class="float-wpp" target="_blank">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.94 3.659 1.437 5.63 1.438h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+</body>
+</html>
